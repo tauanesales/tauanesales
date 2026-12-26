@@ -1,4 +1,4 @@
-### Hello, welcome! I'm Tauane Sales, Fullstack Developer and Social Media Ambassador Latin America at IBM.
+### Hello, welcome! I'm Tauane Sales, Fullstack Developer at NUBANK.
 
 - Researcher in Edge and Fog computing - UFBA
   
